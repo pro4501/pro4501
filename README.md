@@ -25,10 +25,14 @@ Offensive security specialist — BSc Cybersecurity & Digital Forensics (Middles
 
 ### Write-ups & VAPT reports
 
+All write-ups live in one repo: **[pro4501/writeups](https://github.com/pro4501/writeups)**
+
 | Write-up | Focus |
 |----------|-------|
-| [HookLink — WebVerse Labs Pro](https://github.com/pro4501/webverse-hooklink-writeup) | Web range, 7/7 flags — anonymous visitor to root. Full chain: IDOR → account takeover → mass-assignment privesc → command injection → RCE |
-| [PwnLab: Init — VAPT report](https://github.com/pro4501/pwnlab-init-vapt-report) | VulnHub boot-to-root — enumeration, exploitation, privilege escalation, full report (isolated lab) |
+| [HookLink — WebVerse Labs Pro](https://github.com/pro4501/writeups/tree/main/webverse-hooklink) | Web range, 7/7 flags — anonymous visitor to root. Full chain: IDOR → account takeover → mass-assignment privesc → command injection → RCE |
+| [PwnLab: Init — VAPT report](https://github.com/pro4501/writeups/tree/main/pwnlab-init) | VulnHub boot-to-root — 7 findings (3 Critical), LFI → upload → RCE → SUID privesc, full report (isolated lab) |
+| [Tr0ll 1 — walkthrough](https://github.com/pro4501/writeups/tree/main/tr0ll-1) | VulnHub boot-to-root — anonymous FTP → pcap analysis → hidden web paths → SSH foothold → overlayfs kernel exploit (CVE-2015-1328) to root |
+| [Kioptrix 4 — walkthrough](https://github.com/pro4501/writeups/tree/main/kioptrix-4) | VulnHub boot-to-root — SQL injection → restricted shell (lshell) escape → MySQL `sys_exec` UDF to root |
 
 ---
 
